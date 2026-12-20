@@ -1,0 +1,6 @@
+indicator,type,mitre_id,technique_name,tactic,notes
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,hash,T1059.001,,Execution,Initial sample blocked by hash in Summit
+198.51.100.45,ip,,,Command and Control,Outbound IP blocked at firewall
+suspicious-c2-example.test,domain,,,Command and Control,DNS sinkhole/block candidate
+schtasks /create /tn UpdaterSync,artifact,T1053.005,,Persistence,Scheduled task persistence indicator
+powershell -enc <payload>,ttp,T1059.001,,Execution,Encoded PowerShell mapped to Sigma rule

@@ -1,0 +1,67 @@
+[
+  {
+    "id": 5,
+    "indicator": "powershell -enc <payload>",
+    "tier": "TTPs",
+    "rank": 6,
+    "pain": "Tough",
+    "priority": "P1 - Critical",
+    "mitre_id": "T1059.001",
+    "technique_name": "Command and Scripting Interpreter: PowerShell",
+    "tactic": "Execution",
+    "action": "Author/tune Sigma or SIEM behavioral rules and sweep logs.",
+    "notes": "Encoded PowerShell mapped to Sigma rule"
+  },
+  {
+    "id": 4,
+    "indicator": "schtasks /create /tn UpdaterSync",
+    "tier": "Host / Network Artifacts",
+    "rank": 4,
+    "pain": "Annoying",
+    "priority": "P2 - High",
+    "mitre_id": "T1053.005",
+    "technique_name": "Scheduled Task/Job: Scheduled Task",
+    "tactic": "Persistence",
+    "action": "Hunt paths, tasks, services, or configs across endpoints.",
+    "notes": "Scheduled task persistence indicator"
+  },
+  {
+    "id": 3,
+    "indicator": "suspicious-c2-example.test",
+    "tier": "Domain Names",
+    "rank": 3,
+    "pain": "Simple",
+    "priority": "P3 - Medium",
+    "mitre_id": "N/A",
+    "technique_name": "Unmapped",
+    "tactic": "Command and Control",
+    "action": "Sinkhole/block at DNS/proxy and inspect related subdomains.",
+    "notes": "DNS sinkhole/block candidate"
+  },
+  {
+    "id": 2,
+    "indicator": "198.51.100.45",
+    "tier": "IP Addresses",
+    "rank": 2,
+    "pain": "Easy",
+    "priority": "P3 - Medium",
+    "mitre_id": "N/A",
+    "technique_name": "Unmapped",
+    "tactic": "Command and Control",
+    "action": "Apply firewall/egress rule and check recent connections.",
+    "notes": "Outbound IP blocked at firewall"
+  },
+  {
+    "id": 1,
+    "indicator": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tier": "Hash Values",
+    "rank": 1,
+    "pain": "Trivial",
+    "priority": "P4 - Low",
+    "mitre_id": "T1059.001",
+    "technique_name": "Command and Scripting Interpreter: PowerShell",
+    "tactic": "Execution",
+    "action": "Block hash in EDR/allow-deny lists; expect rapid rotation.",
+    "notes": "Initial sample blocked by hash in Summit"
+  }
+]
