@@ -1,0 +1,45 @@
+[
+  {
+    "file": "sample_legit.eml",
+    "subject": "[GitHub] A third-party OAuth application has been added",
+    "verdict": "LOW_RISK",
+    "risk_score": 11,
+    "ml_text_probability": 0.3622,
+    "breakdown": {
+      "header_score": 0,
+      "url_score": 0,
+      "text_score": 11
+    },
+    "signals": [
+      "TF-IDF + LogReg phishing probability: 0.36"
+    ],
+    "defanged_urls": [
+      "hxxps://github[.]com/settings/applications"
+    ]
+  },
+  {
+    "file": "sample_phish.eml",
+    "subject": "URGENT: Your account has been suspended - Verify immediately",
+    "verdict": "HIGH_RISK_PHISH",
+    "risk_score": 100,
+    "ml_text_probability": 0.6896,
+    "breakdown": {
+      "header_score": 80,
+      "url_score": 40,
+      "text_score": 21
+    },
+    "signals": [
+      "From/Reply-To domain mismatch (paypa1-verify.example vs random-drop.example)",
+      "SPF check failed",
+      "DKIM check failed",
+      "DMARC check failed",
+      "URL uses raw IP address: hxxp://198[.]51[.]100[.]45/login[.]php",
+      "Shortened URL detected: hxxp://bit[.]ly/verify-now-test",
+      "TF-IDF + LogReg phishing probability: 0.69"
+    ],
+    "defanged_urls": [
+      "hxxp://198[.]51[.]100[.]45/login[.]php",
+      "hxxp://bit[.]ly/verify-now-test"
+    ]
+  }
+]

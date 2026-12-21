@@ -1,0 +1,17 @@
+From: "GitHub" <noreply@github.com>
+Reply-To: noreply@github.com
+To: dev@example.com
+Subject: [GitHub] A third-party OAuth application has been added
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+Date: Mon, 21 Dec 2026 18:10:00 +0530
+Content-Type: text/plain; charset="utf-8"
+
+Hi there,
+
+You recently authorized a new OAuth application on your GitHub account. If this was you, no action is needed.
+
+You can review your authorized apps here:
+https://github.com/settings/applications
+
+Thanks,
+The GitHub Team
